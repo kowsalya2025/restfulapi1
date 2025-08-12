@@ -1,0 +1,9 @@
+<h2>Student List</h2>
+<a href="{% url 'add_student' %}">Add Student</a>
+<ul>
+{% for student in students %}
+    <li>{{ student.name }} - {{ student.grade }} - {{ student.email }}</li>
+{% empty %}
+    <li>No students found.</li>
+{% endfor %}
+</ul>

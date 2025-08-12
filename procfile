@@ -1,0 +1,1 @@
+gunicorn studentpro.wsgi:application
